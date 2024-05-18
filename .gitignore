@@ -94,3 +94,5 @@ ProjectSettings/AndroidResolverDependencies.xml
 # Assets/Plugins/Android/androidx.collection.collection-1.1.0.jar.meta
 # Assets/Plugins/Android/androidx.activity.activity-1.0.0.aar
 ProjectSettings/GvhProjectSettings.xml
+config.bat
+node_modules
